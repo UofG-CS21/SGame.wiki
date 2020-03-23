@@ -18,36 +18,9 @@ The main focus of the project was to create a space game in which clients will u
 
 
 # Table of contents
-### [Link to Issue Tracker](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/issues)
-### [Link to Issue Board](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/boards)
-### 1. Process & Product Justification
-   * [Process Marks](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/wikis/Process_Marks)
-   * [Product Marks](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/wikis/Product_Marks)
-
-
-
-
-
-
-
-
-### 2. Formative Assessment
-* [Formative Assessment 1 October ](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/wikis/Formative-Assessment/Formative-Assessment-1-(October))
-* [Formative Assessment 2 November ](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/wikis/Formative-Assessment/Formative-Assessment-2-(November))
-* [Formative Assessment 3 December ](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/wikis/Formative-Assessment/Formative-Assessment-3-(December))
-* [Formative Assessment 4 January ](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/wikis/Formative-Assessment/Formative-Assessment-4-(January))
-* [Formative Assessment 5 February ](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/wikis/Formative-Assessment/Formative-Assessment-5-(February))
-
-
-
-
-
-
-
-
 
 ### 3. Important Documents
- * [Depreciated Design Document](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/wikis/Important-Documents/Depreciated-Design-Document)
+ * [Deprecated Design Document](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/wikis/Important-Documents/Depreciated-Design-Document)
  * [Current Design Document](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/wikis/Important-Documents/Current-Design-Document)
  * [API Documentation ](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/wikis/Important-Documents/API-Documentation)
  * [User Stories ](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/wikis/Important-Documents/User-Stories)
@@ -58,8 +31,6 @@ The main focus of the project was to create a space game in which clients will u
 
 
 ### 4. Team Meetings
-[Dissertation Plan](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/wikis/Team-Meetings/Dissertation)
-<br/>
 [Initial Meeting](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/wikis/Team-Meetings/Initial-Meeting)
  * [Meeting 1](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/wikis/Team-Meetings/Meeting-1) 
  * [Meeting 2](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/wikis/Team-Meetings/Meeting-2)
@@ -98,21 +69,6 @@ The main focus of the project was to create a space game in which clients will u
  * [January Customer Day](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/wikis/Customer-Day/January-Customer-Day)
  * [February Customer Day](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/wikis/Customer-Day/February-Customer-Day)
 
-
-
-
-
-
-
-### 7. Customer Day Feedback
- * [November Customer Day Feedback](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/wikis/Customer-Day-Feedback/Customer-day-2-feedback)
- * [January Customer Day Feedback](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/wikis/Customer-Day-Feedback/Customer-day-4-feedback)
- * [February Customer Day Feedback](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/wikis/Customer-Day-Feedback/Customer-day-5-feedback)
-
-
-
-
-
 ### 8. Retrospectives
 [Link to all images for retrospectives](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/tree/master/docs/Retrospectives)
 <br />
@@ -125,7 +81,3 @@ The main focus of the project was to create a space game in which clients will u
 ### 9. Final Demonstration
  * [Final Demonstration](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/wikis//Final-Demonstration/Final_Demonstration)
  * [Handover Process](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/-/wikis/Final-Demonstration/Handover-Process)
-
-# Communication
- * Communication with Adam, our customer is done weekly via video call every Wednesday using Zoom or through Discord
- * Communication For the team and coach is also done through Discord
