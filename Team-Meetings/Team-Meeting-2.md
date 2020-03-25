@@ -39,5 +39,5 @@
    - Rust for Serverside
    - Python or Java for Clientside
 
-![](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/raw/docs/customerday/docs/MeetingDiagrams/Diagram1.jpg)
-![](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/raw/docs/customerday/docs/MeetingDiagrams/Diagram2.jpg)
+![](https://github.com/UofG-CS21/SGame/raw/docs/customerday/docs/MeetingDiagrams/Diagram1.jpg)
+![](https://github.com/UofG-CS21/SGame/raw/docs/customerday/docs/MeetingDiagrams/Diagram2.jpg)

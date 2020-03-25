@@ -1,9 +1,10 @@
 ## Design Document
+
 A SGame server instance is distributed across multiple machines on the Internet.
 Users connect to a `SArbiter` node, that acts as a load balancer and a gateway between them and the actual game servers
 (the "compute nodes", instances of `SGame`).
 
-![Overrall architecture](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/raw/master/docs/CustomerDay/Diagrams/ServerLayout.new.png)
+![Overrall architecture](https://github.com/UofG-CS21/SGame/raw/master/docs/CustomerDay/Diagrams/ServerLayout.new.png)
 
 The core idea behind the scalability of the system is distributing compute nodes across a [Quadtree](https://en.wikipedia.org/wiki/Quadtree).  
 The SGame universe is a quad that is fixed in size (but enormous). It's subdivided into smaller and smaller quads in a recursive fashion;
@@ -14,9 +15,9 @@ it is the `SGame` compute nodes that do all the heavy computations required, and
 The system scales horizontally because, in high load situations, one can just spin up more `SGame` compute nodes and attach them to the running arbiter;
 the arbiter will automatically place them in the quadtree to meet demand.
 Likewise, empty (or nearly empty) compute nodes can be shut down and disconnected from the arbiter in low demand periods; the arbiter will move the ships on them to other nodes.
-This is completely transparent to the user; they just see the REST API exposed by the arbiter, but don't need to know about the internals of the network.  
+This is completely transparent to the user; they just see the REST API exposed by the arbiter, but don't need to know about the internals of the network.
 
-![A quadtree, SGame compute nodes, and ships in them](https://stgit.dcs.gla.ac.uk/tp3-2019-cs21/cs21-main/raw/master/docs/CustomerDay/Diagrams/Quadtree.png)
+![A quadtree, SGame compute nodes, and ships in them](https://github.com/UofG-CS21/SGame/raw/master/docs/CustomerDay/Diagrams/Quadtree.png)
 
 The client ships are directed towards the smallest quadtree node that holds their center; e.g., a ship a quarter the size of the whole universe that
 is perfectly centered on the top-left quad would fit perfectly in the top-left child of the root quad.
@@ -29,6 +30,3 @@ On the other hand, if a event is relevant just to the node that received it (for
 
 Finally, the system has a option of persisting the gamestate of clients so that they can resume from where they left off when disconnecting.
 This is implemented on top of the industry-standard [ElasticSearch](https://elastic.co) system, that has robust sharding and data reliability.
-
-
-
