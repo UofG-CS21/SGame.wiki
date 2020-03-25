@@ -44,4 +44,4 @@
 ### Images:
 
 ![](https://github.com/UofG-CS21/SGame/raw/master/docs/Retrospectives/Retro3FirstOne.jpg)
-![](https://github.com/UofG-CS21/SGame/raw/docs/customerday/docs/Retrospectives/Retro3.jpg)
+![](https://github.com/UofG-CS21/SGame/raw/master/docs/Retrospectives/Retro3.jpg)
